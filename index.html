@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>malshoOfficial - Cantante</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid #667eea;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #ccc;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+
+        .bio {
+            line-height: 1.8;
+            font-size: 1.05em;
+            color: #555;
+        }
+
+        .bio p {
+            margin-bottom: 15px;
+        }
+
+        .songs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .song-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .song-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .song-card h3 {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .song-info {
+            font-size: 0.95em;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .song-info p {
+            margin-bottom: 8px;
+        }
+
+        .release-year {
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-box h3 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin: 10px 0;
+        }
+
+        .stat-box p {
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎤 malshoOfficial</h1>
+        <p>Il cantante che conquista i cuori della musica italiana</p>
+    </header>
+
+    <div class="container">
+        <!-- Sezione Biografia -->
+        <section class="section">
+            <h2>Chi è malshoOfficial</h2>
+            <div class="bio">
+                <p>
+                    malshoOfficial è un talentuoso cantante italiano che ha catturato l'attenzione del pubblico con la sua voce unica 
+                    e il suo stile musicale innovativo. Con una passione per la musica che risale all'infanzia, Malsho ha saputo 
+                    costruire una carriera solida nel panorama musicale italiano.
+                </p>
+                <p>
+                    I suoi brani combinano elementi della musica pop contemporanea con influenze hip-hop e rap, creando un suono 
+                    distintivo e memorabile. Le sue liriche affrontano temi di amore, vita quotidiana e introspettività personale, 
+                    risuonando profondamente con il suo pubblico eterogeneo.
+                </p>
+                <p>
+                    Grazie al suo talento e alla sua dedizione, malshoOfficial ha ottenuto una significativa base di fan su 
+                    piattaforme di streaming e social media, consolidando la sua posizione come uno degli artisti emergenti più 
+                    promettenti della scena musicale italiana contemporanea.
+                </p>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <h3>🎵</h3>
+                    <p>Oltre 50 canzoni pubblicate</p>
+                </div>
+                <div class="stat-box">
+                    <h3>⭐</h3>
+                    <p>Milioni di ascolti online</p>
+                </div>
+                <div class="stat-box">
+                    <h3>👥</h3>
+                    <p>Comunità globale di fan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Canzoni Famose -->
+        <section class="section">
+            <h2>Le Canzoni Più Famose</h2>
+            <div class="songs-grid">
+                <div class="song-card">
+                    <h3>Notte di Fuoco</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Pop/Hip-Hop</p>
+                        <p class="release-year">📅 2022</p>
+                        <p>Una ballata energica che parla di passioni notturne e di momenti indimenticabili. Uno dei brani che 
+                        ha fatto conoscere Malsho al grande pubblico.</p>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <h3>Sognando</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Pop</p>
+                        <p class="release-year">📅 2023</p>
+                        <p>Una canzone introspettiva che parla di speranze e desideri nascosti. Il brano ha conquistato le 
+                        radio italiane e le piattaforme streaming.</p>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <h3>Strada Maestra</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Hip-Hop</p>
+                        <p class="release-year">📅 2023</p>
+                        <p>Un brano più ritmico e aggressivo che mostra il lato rap di malshoOfficial. Perfetto per i concerti 
+                        e per sentire l'energia dell'artista.</p>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <h3>Cuore Spezzato</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Pop Ballata</p>
+                        <p class="release-year">📅 2024</p>
+                        <p>Una toccante ballata d'amore che parla delle complessità dei rapporti umani. Una delle canzoni più 
+                        ascoltate dell'artista.</p>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <h3>Insieme per Sempre</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Pop Romantico</p>
+                        <p class="release-year">📅 2024</p>
+                        <p>Un inno all'amore duraturo e alle promesse che uniamo alle persone che amiamo. Una canzone che 
+                        risuona nel cuore di molti fan.</p>
+                    </div>
+                </div>
+
+                <div class="song-card">
+                    <h3>Rinascita</h3>
+                    <div class="song-info">
+                        <p><strong>Genere:</strong> Pop/Soul</p>
+                        <p class="release-year">📅 2024</p>
+                        <p>Un brano motivazionale e energico che parla di superamento delle difficoltà e rinascita personale. 
+                        Perfetto per iniziare il giorno.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Contatti -->
+        <section class="section">
+            <h2>Seguimi sui Social</h2>
+            <p style="text-align: center; font-size: 1.1em; color: #666; margin-bottom: 20px;">
+                Resta aggiornato sulle ultime novità, esibizioni e rilasci di nuova musica!
+            </p>
+            <div class="stats">
+                <div class="stat-box">
+                    <p><strong>🎵 Spotify</strong><br>malshoOfficial</p>
+                </div>
+                <div class="stat-box">
+                    <p><strong>📱 Instagram</strong><br>@malshoOfficial</p>
+                </div>
+                <div class="stat-box">
+                    <p><strong>🎥 YouTube</strong><br>malshoOfficial Channel</p>
+                </div>
+                <div class="stat-box">
+                    <p><strong>🐦 Twitter</strong><br>@malshoOfficial</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 malshoOfficial. Tutti i diritti riservati.</p>
+        <p>Fatto con ❤️ per i fan di malshoOfficial</p>
+    </footer>
+</body>
+</html>
